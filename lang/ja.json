@@ -15,6 +15,19 @@
   "publications": "査読付き論文",
   "publications_list": [
     {
+      "title": "Parameterized Kidney Exchange: Faster Algorithms and Structural Hardness",
+      "author": "Rin Saito",
+      "links": [
+        {
+          "text": "Proceedings of AAMAS 2027 (To appear)."
+        }
+      ],
+      "highlightText": [
+        "Rin Saito",
+        "AAMAS 2027"
+      ]
+    },
+    {
       "title": "$k$-Product Lists for (Generalized) Feedback Vertex Sets: A Tool for Designing FPT Algorithms",
       "author": "Rin Saito, Yuma Tamura",
       "links": [
